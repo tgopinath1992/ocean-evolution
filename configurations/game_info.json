@@ -1,0 +1,20 @@
+{
+ "id": "ocean-evolution",
+ "title": "Ocean Evolution",
+ "slug": "ocean-evolution",
+ "order": 14,
+ "tagline": "Evolve life in the ocean.",
+ "category": "Progression Universe",
+ "tags": [
+  "Science",
+  "Simulation"
+ ],
+ "version": "0.0.0",
+ "status": "planned",
+ "android_package": "com.baniantree.oceanevolution",
+ "platforms": [],
+ "languages": [
+  "en"
+ ],
+ "accessibility": []
+}
