@@ -1,20 +1,28 @@
 {
- "id": "ocean-evolution",
- "title": "Ocean Evolution",
- "slug": "ocean-evolution",
- "order": 14,
- "tagline": "Evolve life in the ocean.",
- "category": "Progression Universe",
- "tags": [
-  "Science",
-  "Simulation"
- ],
- "version": "0.0.0",
- "status": "planned",
- "android_package": "com.baniantree.oceanevolution",
- "platforms": [],
- "languages": [
-  "en"
- ],
- "accessibility": []
+  "id": "ocean-evolution",
+  "title": "Ocean Evolution",
+  "slug": "ocean-evolution",
+  "order": 14,
+  "tagline": "Evolve life in the ocean.",
+  "category": "Progression Universe",
+  "tags": [
+    "Science",
+    "Simulation"
+  ],
+  "version": "0.1.0",
+  "status": "vertical-slice",
+  "android_package": "com.baniantree.oceanevolution",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }

@@ -3,8 +3,8 @@
   "slug": "ocean-evolution",
   "name": "Ocean Evolution",
   "tagline": "Evolve life in the ocean.",
-  "description": "Evolve life in the ocean. A branching tree of life where every branch is a real path that evolution took.",
-  "overview": "Ocean Evolution is a planned game in the Progression Universe. Feed, grow and choose a change that suits the water you live in. You climb step by step: single cell to the great animals of the sea, across 3.5 billion years. What makes it different: a branching tree of life where every branch is a real path that evolution took. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Begin as one cell. Hunt, grow and choose what comes next on a real tree of life, in a 3D sea full of movement.",
+  "overview": "Lead your creature to food with a tap and watch it grow. When it is fully grown, bubbles show what it could become: jellyfish or coral, ammonite or octopus, shark or bony fish. Some like the water you are in and grow twice as fast. Warm reefs, cold kelp forests, the dark deep and strong currents follow each other. Chase off hunters, let shoals, reefs and hot vents feed you, and reach the tuna, the sea turtle or the blue whale. Every finished branch makes you stronger and swims along in your sea. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Kids & Educational",
@@ -16,13 +16,34 @@
     "progression"
   ],
   "coverImage": "/games/ocean-evolution/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/ocean-evolution/screen-desktop.jpg",
+      "alt": "A tall pink sea anemone with two bubbles showing a jellyfish and a coral",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/ocean-evolution/screen-desktop-2.jpg",
+      "alt": "A red octopus in the dark deep sea with shrimps, a shark and a nautilus around it",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/ocean-evolution/screen-phone.jpg",
+      "alt": "A tall pink sea anemone with two bubbles showing a jellyfish and a coral, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/ocean-evolution/screen-phone-2.jpg",
+      "alt": "A red octopus in the dark deep sea with shrimps, a shark and a nautilus around it, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://ocean-evolution-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/ocean-evolution",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -32,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": true,
   "ageRange": "8+",
   "devices": [
@@ -42,15 +63,33 @@
     "Desktop"
   ],
   "features": [
-    "3.5 billion years of life in the sea",
-    "A branching tree of life",
-    "Every branch is a real path evolution took",
-    "Choose changes that suit your water"
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
+    "A tree of life with 25 kinds and 14 ends",
+    "Every branch is a path evolution really took",
+    "Four waters that suit different animals",
+    "Each kind with its time and a true fact",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Feed, grow and choose a change that suits the water you live in.",
-    "Single cell to the great animals of the sea, across 3.5 billion years.",
-    "A branching tree of life where every branch is a real path that evolution took."
+    "Tap the water to lead your creature to food. Drag to turn the view.",
+    "When it is fully grown, tap a bubble to choose what comes next.",
+    "Look for \"likes this water\": it grows twice as fast.",
+    "Tap a hunter to chase it off.",
+    "At the end of a branch, begin a new line of life."
   ],
-  "accent": "#2E9BD6"
+  "accent": "#2E9BD6",
+  "iconImage": "/games/ocean-evolution/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/ocean-evolution/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
