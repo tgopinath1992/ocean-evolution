@@ -1,0 +1,56 @@
+{
+  "id": "p14",
+  "slug": "ocean-evolution",
+  "name": "Ocean Evolution",
+  "tagline": "Evolve life in the ocean.",
+  "description": "Evolve life in the ocean. A branching tree of life where every branch is a real path that evolution took.",
+  "overview": "Ocean Evolution is a planned game in the Progression Universe. Feed, grow and choose a change that suits the water you live in. You climb step by step: single cell to the great animals of the sea, across 3.5 billion years. What makes it different: a branching tree of life where every branch is a real path that evolution took. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Kids & Educational",
+    "Simulation"
+  ],
+  "tags": [
+    "science",
+    "simulation",
+    "progression"
+  ],
+  "coverImage": "/games/ocean-evolution/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/ocean-evolution",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "8+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "3.5 billion years of life in the sea",
+    "A branching tree of life",
+    "Every branch is a real path evolution took",
+    "Choose changes that suit your water"
+  ],
+  "howToPlay": [
+    "Feed, grow and choose a change that suits the water you live in.",
+    "Single cell to the great animals of the sea, across 3.5 billion years.",
+    "A branching tree of life where every branch is a real path that evolution took."
+  ],
+  "accent": "#2E9BD6"
+}
